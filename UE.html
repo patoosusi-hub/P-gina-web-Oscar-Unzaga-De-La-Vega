@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Unidad Educativa Oscar Unzaga de la Vega</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Unidad Educativa "Oscar Unzaga de la Vega"</h1>
+        <nav>
+            <ul>
+                <li><a href="img/FB_IMG_1776280333762.jpg">Fotos</a></li>
+                <li><a href="#documentos">Documentos</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#comentarios">Comentarios</a></li>
+                <li><a href="#interes">Sección de Interés</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="Fotos">
+        <h2>Galería de Fotos</h2>
+        <div class="galeria">
+            <img src="img/FB_IMG_1776280333762.jpg" alt="Foto 1">
+            <img src="img/Screenshot_20260415-164632.jpg" alt="Foto 2">
+        </div>
+    </section>
+
+    <section id="documentos">
+        <h2>Documentos</h2>
+        <ul>
+            <li><a href="docs/plan_estudios.pdf" target="_blank">Plan de Estudios</a></li>
+            <li><a href="docs/reglamento.pdf" target="_blank">Reglamento Interno</a></li>
+        </ul>
+    </section>
+
+    <section id="videos">
+        <h2>Videos</h2>
+        <video controls>
+            <source src="videos/presentacion.mp4" type="video/mp4">
+            Tu navegador no soporta video.
+        </video>
+    </section>
+
+    <section id="comentarios">
+        <h2>Comentarios</h2>
+        <form action="comentarios.php" method="POST">
+            <textarea name="comentario" placeholder="Escribe tu comentario aquí..." required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="lista-comentarios"></div>
+    </section>
+
+    <section id="interes">
+        <h2>Sección de Interés</h2>
+        <p>Noticias, actividades y proyectos destacados de la Unidad Educativa.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Unidad Educativa Oscar Unzaga de la Vega</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
